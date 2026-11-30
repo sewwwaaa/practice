@@ -13,7 +13,7 @@ exports.config = {
   /**
    * Your New Relic license key.
    */
-  license_key: 'f90c907009e128273608e7c6813ddd2d67a2NRAL',
+  license_key: 'b82e927d45f1563860d904e7236ce5369669NRAL',
   logging: {
     /**
      * Level at which to log. 'trace' is most useful to New Relic when diagnosing
